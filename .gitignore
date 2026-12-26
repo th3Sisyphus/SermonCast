@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.secrets/
+data/sources/
+data/media/
+data/backups/
+node_modules/
+dist/
+src-tauri/target/
